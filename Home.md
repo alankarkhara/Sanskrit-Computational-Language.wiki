@@ -36,4 +36,8 @@ RC2 preserves the original task specification and checks proposed interpretation
 
 ## Scope and citation
 
-RC1, RC2 and RC3 are research pre-releases. The linguistic implementation covers selected constructions, and the reported live results apply to the pilot tasks. Use **Cite this repository** on the repository home page and record the exact release tag when reporting results. See the [license](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/main/LICENSE) and the repository’s contribution and security policies for reuse and reporting.
+RC1, RC2 and RC3 are research pre-releases. The linguistic implementation covers selected constructions, and the reported live results apply to the pilot tasks. See the [license](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/main/LICENSE) and the repository’s contribution and security policies for reuse and reporting.
+
+Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.3) [Computer software]. Zenodo. [10.5281/zenodo.24857216](https://doi.org/10.5281/zenodo.24857216).
+
+Use the DOI for the exact release evaluated: [RC3](https://doi.org/10.5281/zenodo.24857216) · [RC2](https://doi.org/10.5281/zenodo.24709063) · [RC1](https://doi.org/10.5281/zenodo.24708992). Use the [all-versions DOI](https://doi.org/10.5281/zenodo.24708990) when citing the software series.
