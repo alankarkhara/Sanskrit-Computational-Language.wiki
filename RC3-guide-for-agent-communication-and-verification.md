@@ -46,4 +46,10 @@ python core080_cli.py core080/examples/rc3_handover.scl
 python verify_rc3.py --output ../rc3-verification
 ```
 
-Inspect the per-case observations, property counts, replay transcripts and counterexample report. When reporting results, cite tag `v1.0.0-rc.3` and record the Python version used for the run. [Tagged implementation guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.3/RC3_START_HERE.md) · [Release and archive checksum](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3).
+Inspect the per-case observations, property counts, replay transcripts and counterexample report. When reporting results, cite the [RC3 Zenodo archive](https://doi.org/10.5281/zenodo.24857216) and record the Python version used for the run. [Tagged implementation guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.3/RC3_START_HERE.md) · [Release and archive checksum](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3).
+
+## Citation
+
+Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.3) [Computer software]. Zenodo. [10.5281/zenodo.24857216](https://doi.org/10.5281/zenodo.24857216).
+
+Use the DOI for the exact release evaluated: [RC3](https://doi.org/10.5281/zenodo.24857216) · [RC2](https://doi.org/10.5281/zenodo.24709063) · [RC1](https://doi.org/10.5281/zenodo.24708992). Use the [all-versions DOI](https://doi.org/10.5281/zenodo.24708990) when citing the software series.
