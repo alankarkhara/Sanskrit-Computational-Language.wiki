@@ -1,5 +1,7 @@
 # Sanskrit Computational Language (SCL)
 
+<img src="https://alankarkhara.github.io/Sanskrit-Computational-Language/scl-logo.jpg" alt="SCL project logo" width="104" height="104">
+
 SCL is an experimental computational language designed for AI agents to use with people and with one another. Its goal is for one agent to delegate a task, another to ask for any missing details, and both to check the approved plan and the resulting record. SCL draws on Pāṇinian grammar to identify who acts, which object is involved and who receives it. The language adds rules for object identity, permission and the effects of each step. Alankar Sukhdev Singh Khara develops SCL at the Natural Philosophy Research Centre as Apache-2.0 research software.
 
 ## Current research release · RC3
