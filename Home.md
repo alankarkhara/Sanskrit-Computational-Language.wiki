@@ -4,7 +4,18 @@
 
 SCL is an experimental computational language designed for AI agents to use with people and with one another. Its goal is for one agent to delegate a task, another to ask for any missing details, and both to check the approved plan and the resulting record. SCL draws on Pāṇinian grammar to identify who acts, which object is involved and who receives it. The language adds rules for object identity, permission and the effects of each step. Alankar Sukhdev Singh Khara develops SCL at the Natural Philosophy Research Centre as Apache-2.0 research software.
 
-## Current research release · RC4
+## Current research release · RC5
+
+**SCL v1.0.0-rc.5** is the E4.46-based research prerelease. It routes supported instructions to full SCL review, preserves the original text alongside bounded hypotheses in hybrid review, or falls back to ordinary prose without SCL annotations. It extends clause-level grammatical evidence into cross-sentence reference, deadlines and conditions, signed clarification, typed computation and auditable local workflows. Review, authorization, execution and replay remain separate.
+
+[Read the RC5 guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC5-guide-for-ambiguity-resolution-and-verification) · [GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5) · [Cite or download the RC5 Zenodo archive](https://doi.org/10.5281/zenodo.25031371)
+
+- [Architecture and component index](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_COMPONENT_INDEX.md): all 12 subsystems, from the communication gateway to verification and assurance.
+- [Pāṇinian register](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/PANINIAN_RULE_REGISTER.csv) and [SCL register](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/SCL_RULE_REGISTER.csv): 119 classified Pāṇinian references, 45 native SCL functions and 83 policy entries or groups.
+- [Ambiguity-resolution experiment and graph](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.md): 89/90 confirmed model–case outcomes with RC5 assistance versus 63/90 without it, across the same 30 controlled cases and three model interfaces. This is not unrestricted-English accuracy or a token-savings result.
+- [Reproduce the public checks](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC5-guide-for-ambiguity-resolution-and-verification#verification-and-how-to-reproduce-it): 1,772 tests passed with four documented fixture exclusions. Use a checkout of the Git tag for the public verifier. The public web simulator remains an RC4 replay demo.
+
+## Earlier milestone · RC4
 
 RC4 asks stepwise questions when a controlled paragraph supports more than one workflow. It can distinguish a deadline for sharing from a deadline for both sharing and reading, and distinguish the scheduled sequence from a dependency on verified success. Reaching review still does not authorize execution.
 
@@ -20,6 +31,7 @@ The RC3 guide explains the two-agent exchange, the 15 operational rules written 
 
 | Resource | What you’ll find |
 | --- | --- |
+| [RC5 · v1.0.0-rc.5](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC5-guide-for-ambiguity-resolution-and-verification) | Current guide: architecture, rules, ambiguity evidence, citation and reproduction |
 | [RC4 · v1.0.0-rc.4](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC4-guide-for-paragraph-workflow-review) | Paragraph scope, precise clarification, success guards, and reproduction |
 | [RC3 · v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC3-guide-for-agent-communication-and-verification) | Agent workflows, permissions, replay evidence and reproduction instructions |
 | [Project site](https://alankarkhara.github.io/Sanskrit-Computational-Language/) | An overview, examples, and direct release links |
@@ -43,8 +55,8 @@ RC2 preserves the original task specification and checks proposed interpretation
 
 ## Scope and citation
 
-RC1 through RC4 are research pre-releases. The linguistic implementation covers selected constructions, and the reported live results apply to the pilot tasks. See the [license](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/main/LICENSE) and the repository’s contribution and security policies for reuse and reporting.
+RC1 through RC5 are research prereleases. The linguistic implementation covers selected constructions, and the reported live results apply to the pilot tasks. See the [license](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/main/LICENSE) and the repository’s contribution and security policies for reuse and reporting.
 
-Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.4) [Computer software]. Zenodo. [10.5281/zenodo.24884508](https://doi.org/10.5281/zenodo.24884508).
+Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.5) [Computer software]. Zenodo. [10.5281/zenodo.25031371](https://doi.org/10.5281/zenodo.25031371).
 
-Use the DOI for the exact release evaluated: [RC4](https://doi.org/10.5281/zenodo.24884508) · [RC3](https://doi.org/10.5281/zenodo.24857216) · [RC2](https://doi.org/10.5281/zenodo.24709063) · [RC1](https://doi.org/10.5281/zenodo.24708992). Use the [all-versions DOI](https://doi.org/10.5281/zenodo.24708990) when citing the software series.
+Use the DOI for the exact release evaluated: [RC5](https://doi.org/10.5281/zenodo.25031371) · [RC4](https://doi.org/10.5281/zenodo.24884508) · [RC3](https://doi.org/10.5281/zenodo.24857216) · [RC2](https://doi.org/10.5281/zenodo.24709063) · [RC1](https://doi.org/10.5281/zenodo.24708992). Use the [all-versions DOI](https://doi.org/10.5281/zenodo.24708990) when citing the software series.
