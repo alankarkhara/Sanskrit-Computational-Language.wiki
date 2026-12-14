@@ -80,7 +80,7 @@ PYTHONTZPATH='' python -B tools/rc5_quickstart.py
 PYTHONTZPATH='' python -B verify_rc5_public.py --output ../rc5-public-verification
 ```
 
-Use a fresh output directory outside the checkout. On PowerShell set `$env:PYTHONTZPATH = ''` before running the Python commands and omit the POSIX prefix. Fixtures and example keys are not for real authentication. The [public web simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/) is an **RC4 replay demo**; use the tagged RC5 source and quickstart for this release.
+Use a fresh output directory outside the checkout. On PowerShell set `$env:PYTHONTZPATH = ''` before running the Python commands and omit the POSIX prefix. Fixtures and example keys are not for real authentication. The [SCL RC5 Instruction Lab](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/rc5/) previews full review, hybrid review, and plain-prose fallback with fictional examples. It accepts up to 4,096 characters, runs in the browser, and does not send unsupported prose to an AI model or perform real actions. The [SCL RC4 Lab](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/lab/) remains a separate legacy demo. Use the tagged SCL RC5 source and the quickstart above to reproduce the release checks.
 
 ## Citation, archive integrity and limits
 
