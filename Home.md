@@ -4,7 +4,52 @@
 
 SCL is an experimental computational language designed for AI agents to use with people and with one another. Its goal is for one agent to delegate a task, another to ask for any missing details, and both to check the approved plan and the resulting record. SCL draws on Pāṇinian grammar to identify who acts, which object is involved and who receives it. The language adds rules for object identity, permission and the effects of each step. Alankar Sukhdev Singh Khara develops SCL at the Natural Philosophy Research Centre as Apache-2.0 research software.
 
-## Current research release · RC5
+## Current public research release · RC6
+
+**SCL v1.0.0-rc.6 (CERT97)** is the public successor to RC5 and a substantial consolidation of Pāṇinian grammar, the original Alankar Rule system, and contextual computational analysis. RC6 preserves all 22 RC5 public interfaces as identical callable objects and adds 38 interfaces, for a total of 60.
+
+[Read the comprehensive RC6 guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC6-guide-for-consolidated-architecture-and-verification) · [Download RC6](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.6) · [Release notes](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_RELEASE_NOTES.md) · [Developer guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_DEVELOPER_GUIDE.md)
+
+### RC6 consolidated architecture
+
+```mermaid
+flowchart TD
+    A[Unrestricted Unicode English input] --> B[Unified source and context gateway]
+    B --> C[Clause analysis: Paninian grammar + Alankar clause rules]
+    C --> D[Alankar sentence analysis]
+    D --> E[Alankar paragraph analysis]
+    E --> F[Alankar workflow analysis]
+    F --> G{Complete replay-verified review?}
+    G -->|Yes| H[Typed SCL review and replay]
+    G -->|No| I[Original English via RC5 ordinary callback]
+    J[Alankar special services: math, clarification, authority, provenance] --- C
+    J --- D
+    J --- E
+    J --- F
+```
+
+Unrestricted Unicode English enters the unified gateway. Applicable grammatical and semantic review profiles analyse clause, sentence, paragraph and workflow structure; cross-cutting Alankar special rules support computation, clarification and verification. When complete replay-verified review is available, SCL returns a typed representation; otherwise the original English, context and inherited annotations pass unchanged to the ordinary RC5 backend. A review is distinct from independently authorized execution.
+
+### RC6 at a glance
+
+| Measurement | RC6 |
+| --- | ---: |
+| Pāṇinian initial native rule-ledger evidence | 3,983/3,983 |
+| Alankar registered entries | 172 |
+| RC5 public interfaces preserved | 22/22 |
+| Total public interfaces | 60 |
+| Historical native inflection parity | 4,243/4,243 |
+| Source assertion accounting | 10,118/10,118 |
+| Enabled RC5 and RC6 regressions | 419 + 574 |
+
+The 172 Alankar register entries comprise 24 clause, 31 sentence, 21 paragraph, 36 workflow and 60 special records, preserving 128 historical entries and adding 44 RC6 extension records. Native grammar adds source-conditioned derivational and historical forms, required intermediate states and trace-backed source accounting. Contextual workflow profiles add typed object and actor identity, scope, approvals, explicit ordering and local-calendar deadlines.
+
+- [Pāṇinian rule register](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_PANINIAN_REGISTER.csv) — one evidence anchor per native ledger identifier.
+- [Alankar rule register](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_ALANKAR_REGISTER.json) — detailed specifications, aliases and provenance.
+- [Architecture](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_ARCHITECTURE.md) · [All public APIs](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_PUBLIC_API.json) · [Construction inventory](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_CONSTRUCTIONS.md).
+- [Verification dossier](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/docs/rc6/RC6_VERIFICATION.md) · [Release CI](https://github.com/alankarkhara/Sanskrit-Computational-Language/actions/runs/51510996123) — separately scoped evidence measures; independent normative certification remains tracked separately.
+
+## Earlier milestone · RC5
 
 **SCL v1.0.0-rc.5** is the E4.46-based research prerelease. It routes supported instructions to full SCL review, preserves the original text alongside bounded hypotheses in hybrid review, or falls back to ordinary prose without SCL annotations. It extends clause-level grammatical evidence into cross-sentence reference, deadlines and conditions, signed clarification, typed computation and auditable local workflows. Review, authorization, execution and replay remain separate.
 
@@ -31,7 +76,8 @@ The RC3 guide explains the two-agent exchange, the 15 operational rules written 
 
 | Resource | What you’ll find |
 | --- | --- |
-| [RC5 · v1.0.0-rc.5](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC5-guide-for-ambiguity-resolution-and-verification) | Current guide: architecture, rules, ambiguity evidence, citation and reproduction |
+| [RC6 · v1.0.0-rc.6](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC6-guide-for-consolidated-architecture-and-verification) | Current guide: consolidated architecture, both rule registers, English gateway, examples and verification |
+| [RC5 · v1.0.0-rc.5](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC5-guide-for-ambiguity-resolution-and-verification) | Historical guide: architecture, rules, ambiguity evidence, citation and reproduction |
 | [RC4 · v1.0.0-rc.4](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC4-guide-for-paragraph-workflow-review) | Paragraph scope, precise clarification, success guards, and reproduction |
 | [RC3 · v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC3-guide-for-agent-communication-and-verification) | Agent workflows, permissions, replay evidence and reproduction instructions |
 | [Project site](https://alankarkhara.github.io/Sanskrit-Computational-Language/) | An overview, examples, and direct release links |
@@ -41,7 +87,7 @@ The RC3 guide explains the two-agent exchange, the 15 operational rules written 
 
 ## Grammar and derivation certificates
 
-In the sandhi example **dadhi + atra → dadhyatra**, the final *i* in *dadhi* becomes *y* before a vowel under Aṣṭādhyāyī 6.1.77, *iko yaṇ aci*. A derivation certificate records the rule, inputs, and output for checking. The implementation includes selected pratyāhāras, four executable sandhi transformations, bounded verbal paradigms, and restricted kāraka analysis. The release also documents structured sūtra-premise recognizers, which identify applicability conditions.
+In the sandhi example **dadhi + atra → dadhyatra**, the final *i* in *dadhi* becomes *y* before a vowel under Aṣṭādhyāyī 6.1.77, *iko yaṇ aci*. A derivation certificate records the rule, inputs, and output for checking. Earlier releases implemented selected pratyāhāras, four executable sandhi transformations, bounded verbal paradigms, and restricted kāraka analysis. Earlier releases also documented structured sūtra-premise recognizers. RC6 expands these foundations with native derivational evidence across the selected rule ledger; see the [RC6 guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC6-guide-for-consolidated-architecture-and-verification).
 
 ## Task interpretation and execution
 
@@ -55,8 +101,10 @@ RC2 preserves the original task specification and checks proposed interpretation
 
 ## Scope and citation
 
-RC1 through RC5 are research prereleases. The linguistic implementation covers selected constructions, and the reported live results apply to the pilot tasks. See the [license](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/main/LICENSE) and the repository’s contribution and security policies for reuse and reporting.
+RC1 through RC6 are research release candidates. RC6 is the current public GitHub release, with exact evidence and certification scope documented in the [RC6 guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC6-guide-for-consolidated-architecture-and-verification). The historical live results apply to their original pilot tasks. See the [license](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/main/LICENSE) and the repository’s contribution and security policies for reuse and reporting.
 
-Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.5) [Computer software]. Zenodo. [10.5281/zenodo.25031371](https://doi.org/10.5281/zenodo.25031371).
+For RC6, cite Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.6) [Computer software]. GitHub, [tagged release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.6), commit dfe1f3e505f33dc3bacba0b2dbf571e97703d552. See [CITATION.cff](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.6/CITATION.cff).
+
+Historical RC5 citation: Khara, A. S. S. (2026). *Sanskrit Computational Language (SCL)* (v1.0.0-rc.5) [Computer software]. Zenodo. [10.5281/zenodo.25031371](https://doi.org/10.5281/zenodo.25031371).
 
 Use the DOI for the exact release evaluated: [RC5](https://doi.org/10.5281/zenodo.25031371) · [RC4](https://doi.org/10.5281/zenodo.24884508) · [RC3](https://doi.org/10.5281/zenodo.24857216) · [RC2](https://doi.org/10.5281/zenodo.24709063) · [RC1](https://doi.org/10.5281/zenodo.24708992). Use the [all-versions DOI](https://doi.org/10.5281/zenodo.24708990) when citing the software series.
